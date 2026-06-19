@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SecureVault
+GenericName=File Encryption Tool
+Comment=Encrypt and decrypt files with AES-256-GCM and Argon2id
+Exec=bash /home/mr_neutrinho/.local/bin/securevault
+Icon=security-high
+Terminal=false
+Categories=Utility;Security;
+Keywords=encrypt;decrypt;security;vault;crypto;
+StartupNotify=true
+StartupWMClass=SecureVault
